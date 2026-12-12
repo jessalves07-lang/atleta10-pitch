@@ -396,6 +396,8 @@ svg.i { width: 1em; height: 1em; fill: currentColor; flex: none; }
 /* ============ S16 modelo ============ */
 .s-model { background: var(--ink); }
 .s-model h2 { position: absolute; left: 3.2cqw; top: 6.8cqw; font-size: 6cqw; width: 72cqw; white-space: nowrap; }
+.s-model .proof { position: absolute; right: 3.2cqw; top: 6.4cqw; width: 19.5cqw; background: #1b1b22; color: var(--chalk); border-radius: 1.2cqw; padding: 1.1cqw 1.4cqw; font-size: 1.3cqw; line-height: 1.25; font-weight: 500; }
+.s-model .proof b { display: block; font-family: var(--display); font-weight: 900; font-stretch: 58%; text-transform: uppercase; font-size: 3.2cqw; line-height: .9; color: var(--lime); margin-bottom: .4cqw; }
 .s-model .cols { position: absolute; left: 3.2cqw; right: 3.2cqw; top: 15.6cqw; bottom: 4cqw; display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: .8cqw; }
 .s-model .col { position: relative; border-radius: 1.6cqw; padding: 2cqw 2.2cqw; display: flex; flex-direction: column; overflow: hidden; }
 .s-model .col.free { background: var(--lime); color: var(--ink); }
@@ -816,10 +818,79 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
 .bz-ask2 .asks .big.w { font-size: 6.2cqw; }
 .bz-ask2 .tl { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1cqw; padding-top: 1.8cqw; }
 .bz-ask2 .tl::before { content: ""; position: absolute; left: 0; right: 0; top: .5cqw; height: .2cqw; background: var(--ink); opacity: .25; }
-.bz-ask2 .tl div { position: relative; display: grid; gap: .3cqw; }
+.bz-ask2 .tl div { position: relative; display: grid; gap: .3cqw; align-content: start; }
 .bz-ask2 .tl div::before { content: ""; position: absolute; left: 0; top: -1.75cqw; width: 1.3cqw; height: 1.3cqw; border-radius: 50%; background: var(--violet); }
 .bz-ask2 .tl b { font-family: var(--display); font-weight: 900; font-stretch: 62%; text-transform: uppercase; font-size: 2.8cqw; line-height: 1; }
 .bz-ask2 .tl p { font-size: 2.15cqw; }
+
+
+/* ===== v3: problema, solução, modelo, go-to-market, tração com pesquisa ===== */
+.bz .cd.rv { opacity: 0; }
+.bz-prob2 .bz-body { grid-template-columns: 25cqw 1fr; gap: 1cqw; }
+.bz-prob2 figure { margin: 0; display: grid; grid-template-rows: 1fr auto; gap: .9cqw; min-height: 0; }
+.bz-prob2 figure .ph { border-radius: 1.6cqw; overflow: hidden; min-height: 0; }
+.bz-prob2 figure img { width: 100%; height: 100%; object-fit: cover; object-position: 35% 30%; display: block; }
+.bz-prob2 figcaption { font-size: 1.9cqw !important; color: var(--mut); line-height: 1.25; }
+.bz-prob2 .grid4 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 1cqw; min-height: 0; }
+.bz-prob2 .cd { padding: 1.8cqw 2.2cqw; gap: .5cqw; justify-content: flex-end; }
+.bz-prob2 .cd .big { font-size: 5.4cqw; margin-top: auto; }
+
+.bz-sol2 .bz-body { grid-template-columns: repeat(4, 1fr); gap: 1cqw; }
+.bz-sol2 .cd { padding: 2.2cqw; gap: .9cqw; }
+.bz-sol2 .cd .big { font-size: 7.6cqw; margin-top: auto; }
+.bz-sol2 .k { min-height: 4.6cqw; align-items: flex-start; }
+
+.bz-model2 .bz-body { grid-template-rows: 1fr auto; gap: 1cqw; }
+.bz-model2 .top { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1cqw; min-height: 0; }
+.bz-model2 .top .cd .big { font-size: 6.6cqw; margin-top: auto; }
+.bz-model2 .bot { display: grid; grid-template-columns: 1.35fr 1fr; gap: 1cqw; }
+.bz-model2 .econ { background: #17171d; color: var(--chalk); }
+.bz-model2 .econ .k svg { color: var(--lime); }
+.bz-model2 .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2cqw; }
+.bz-model2 .kpis .big { font-size: 4cqw; color: var(--lime); }
+.bz-model2 .kpis p:not(.big) { font-size: 1.95cqw; line-height: 1.2; color: #c9c9c4; }
+.bz-model2 .proof .big { font-size: 4.6cqw; }
+.bz-model2 .proof .row { display: grid; grid-template-columns: auto 1fr; gap: 1.4cqw; align-items: center; }
+
+.bz-gtm2 .bz-body { grid-template-columns: repeat(3, 1fr); gap: 1cqw; }
+.bz-gtm2 .cd { padding: 2.4cqw; gap: .9cqw; }
+.bz-gtm2 .cd .big { font-size: 8.4cqw; margin-top: auto; }
+
+.bz-trac3 .bz-body { grid-template-columns: 1.15fr 1fr; grid-template-rows: minmax(0, 1fr); gap: 1cqw; }
+.bz-trac3 .voice { padding: 2.2cqw 2.6cqw; gap: 0; align-self: stretch; height: 100%; }
+.bz-trac3 .voice .head { display: flex; justify-content: space-between; align-items: center; gap: 1cqw; padding-bottom: .8cqw; }
+.bz-trac3 .voice .head .pill { background: var(--lime); color: var(--ink); }
+.bz-trac3 .voice p { margin: 0; }
+.bz-trac3 .voice .head .k { min-height: 0; height: auto; }
+.bz-trac3 .vrow { flex: 1 1 auto; display: grid; grid-template-columns: 9.5cqw 1fr; gap: 1.4cqw; align-items: center; border-top: .12cqw solid rgba(255,255,255,.25); }
+.bz-trac3 .vrow .big { font-size: 5.2cqw; color: var(--lime); }
+.bz-trac3 .vrow div { display: grid; gap: .8cqw; align-content: center; }
+.bz-trac3 .meter { height: .55cqw; border-radius: 99px; background: rgba(255,255,255,.22); overflow: hidden; }
+.bz-trac3 .meter i { display: block; height: 100%; width: var(--w); background: var(--lime); border-radius: inherit; }
+.bz-trac3 .voice .src { padding-top: 1cqw; }
+.bz-trac3 .side { display: grid; grid-template-rows: auto 1fr; gap: 1cqw; min-height: 0; }
+.bz-trac3 .prod { background: #17171d; color: var(--chalk); }
+.bz-trac3 .prod .k svg { color: var(--lime); }
+.bz-trac3 .stats3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2cqw; }
+.bz-trac3 .stats3 .big { font-size: 4.4cqw; color: var(--lime); }
+.bz-trac3 .stats3 p:not(.big) { font-size: 1.95cqw; line-height: 1.2; color: #c9c9c4; }
+.bz-trac3 .p1.cd .big { font-size: 6.4cqw; margin-top: auto; }
+
+/* ===== animações do palco (o PDF ignora: lá nenhum slide recebe .is-on) ===== */
+@keyframes bzBar { from { clip-path: inset(100% 0 0 0 round 1.6cqw); } to { clip-path: inset(0 0 0 0 round 1.6cqw); } }
+@keyframes bzPop { 0% { opacity: 0; scale: .82; } 70% { opacity: 1; scale: 1.04; } 100% { opacity: 1; scale: 1; } }
+@keyframes bzW { from { width: 0; } }
+@keyframes bzLine { from { scale: 0 1; } }
+@keyframes bzDot { from { scale: 0; } }
+.is-on.bz-mkt2 .cd { opacity: 1; animation: bzBar 1s var(--ease) var(--d, 0s) both; }
+.is-on.bz-comp2 .us { animation: bzPop .8s var(--ease) var(--d, 1s) both; }
+.is-on.bz-comp2 .ax { animation: rise .8s var(--ease) .2s both; }
+.is-on.bz-trac3 .meter i { animation: bzW 1.3s var(--ease) var(--d, .4s) both; }
+.bz-ask2 .tl::before { transform-origin: left center; }
+.is-on.bz-ask2 .tl::before { animation: bzLine 1.4s var(--ease) .9s both; }
+.is-on.bz-ask2 .tl div::before { animation: bzDot .5s var(--ease) var(--d, 1s) both; }
+.is-on.bz-ask2 .tl div { animation: rise .8s var(--ease) var(--d, 1s) both; }
+@media (prefers-reduced-motion: reduce) { .bz *, .bz *::before { animation: none !important; opacity: 1 !important; clip-path: none !important; } }
 
 /* encerramento */
 .bz-end { display: grid; grid-template-columns: 1.3fr 1fr; padding: 0 0 0 5cqw; gap: 3cqw; }
@@ -1110,14 +1181,15 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
   <section hidden data-brand="off" class="slide bz light bz-mkt2" id="mercado" data-title="Mercado" data-tone="light" aria-labelledby="t-mercado">
     <h2 class="bz-t" id="t-mercado"><span class="lbl">Mercado:</span> de 4,6 milhões de atletas a até 8.800 assinantes em 3 anos</h2>
     <div class="bz-body">
-      <article class="cd c-cob"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-users-three"/></svg>Mercado total</p><p class="big push">4,6 mi</p><p class="what">praticantes e ex-praticantes de vôlei, basquete e handebol</p><p class="src">IBGE, PNAD 2015</p></article>
-      <article class="cd c-vio"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg>Querem carreira ou bolsa</p><p class="big push">220 mil</p><p class="what">até 20% dos 1,1 mi que ainda jogam</p><p class="src">Hipótese: 10% a 20%, ou 110 a 220 mil</p></article>
-      <article class="cd c-lime"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-trophy"/></svg>Nossa meta em 3 anos</p><p class="big push">8.800</p><p class="what">assinantes, até R$&nbsp;2 mi por ano</p><p class="src">Hipótese: 2% a 4%, ou 2.200 a 8.800</p></article>
+      <article class="cd c-cob" style="--d:0.25s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-users-three"/></svg>Mercado total</p><p class="big push cnt">4,6 mi</p><p class="what">praticantes e ex-praticantes de vôlei, basquete e handebol</p><p class="src">IBGE, PNAD 2015</p></article>
+      <article class="cd c-vio" style="--d:0.5s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg>Querem carreira ou bolsa</p><p class="big push cnt">220 mil</p><p class="what">até 20% dos 1,1 mi que ainda jogam</p><p class="src">Hipótese: 10% a 20%, ou 110 a 220 mil</p></article>
+      <article class="cd c-lime" style="--d:0.75s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-trophy"/></svg>Nossa meta em 3 anos</p><p class="big push cnt">8.800</p><p class="what">assinantes, até R$&nbsp;2 mi por ano</p><p class="src">Hipótese: 2% a 4%, ou 2.200 a 8.800</p></article>
     </div>
   </section>
 
   <section class="slide s-model" id="modelo" data-title="Modelo freemium" hidden aria-labelledby="t-modelo">
     <h2 class="d rv-clip" id="t-modelo">Grátis para jogar. Pago para ir além.</h2>
+    <p class="proof rv" style="--d:.8s"><b>8 de 17</b>atletas da nossa pesquisa pagariam o Pro, todos até R$&nbsp;19,90</p>
     <div class="cols">
       <article class="col free rv" style="--d:.3s"><span class="ic"><svg class="i"><use href="#i-heartbeat"/></svg></span><h3 class="d">Gratuito</h3><p class="one">Trilhas, exercícios, medição e ligas para todos</p></article>
       <article class="col pro rv" style="--d:.42s"><span class="ic"><svg class="i"><use href="#i-crown"/></svg></span><h3 class="d">Pro</h3><p class="price">R$&nbsp;19,90/mês ou R$&nbsp;179/ano</p><p class="one">Perfil visto por recrutadores verificados e análises avançadas</p></article>
@@ -1129,42 +1201,41 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
     <h2 class="bz-t" id="t-comp"><span class="lbl">Concorrência:</span> quem mede não leva até recrutadores, e quem leva cobra caro</h2>
     <div class="bz-body">
       <p class="ax y">Leva até recrutadores <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></p>
-      <article class="cd c-white"><h3>Agências e peneiras</h3><p>R$&nbsp;8 a 10 mil por bolsa, sem medida padrão</p></article>
-      <article class="cd c-lime us"><h3>Atleta10</h3><p>Grátis e mede pelo celular Android</p><span class="pill">Recrutadores: próximo passo</span></article>
-      <article class="cd c-white"><h3>Redes sociais</h3><p>Grátis, mas vídeo solto não permite comparar atletas</p></article>
-      <article class="cd c-white"><h3>HomeCourt</h3><p>Só basquete e iPhone, em inglês, R$&nbsp;23,90/mês</p></article>
+      <article class="cd c-white rv" style="--d:0.3s"><h3>Agências e peneiras</h3><p>R$&nbsp;8 a 10 mil por bolsa, sem medida padrão</p></article>
+      <article class="cd c-lime us" style="--d:1.05s"><h3>Atleta10</h3><p>Grátis e mede pelo celular Android</p><span class="pill">Recrutadores: próximo passo</span></article>
+      <article class="cd c-white rv" style="--d:0.45s"><h3>Redes sociais</h3><p>Grátis, mas vídeo solto não permite comparar atletas</p></article>
+      <article class="cd c-white rv" style="--d:0.6s"><h3>HomeCourt</h3><p>Só basquete e iPhone, em inglês, R$&nbsp;23,90/mês</p></article>
       <p class="ax x">Mede o desempenho <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></p>
-      <p class="foot"><b>TryoutPlayers</b> também mede e conecta, mas só atende equipes.<br><span class="src">Fontes: App Store Brasil (2022), Lance! (2019), IstoÉ (2019)</span></p>
+      <p class="foot rv" style="--d:0.8s"><b>TryoutPlayers</b> também mede e conecta, mas só atende equipes.<br><span class="src">Fontes: App Store Brasil (2022), Lance! (2019), IstoÉ (2019)</span></p>
     </div>
   </section>
 
-  <section hidden data-brand="off" class="slide bz dark bz-trac2" id="tracao" data-title="Tração e validação" aria-labelledby="t-tracao">
-    <h2 class="bz-t" id="t-tracao"><span class="lbl">Tração:</span> produto no ar e medição testada; validação com atletas em 90 dias</h2>
+  <section hidden data-brand="off" class="slide bz dark bz-trac3" id="tracao" data-title="Tração e validação" aria-labelledby="t-tracao">
+    <h2 class="bz-t" id="t-tracao"><span class="lbl">Tração e validação:</span> 17 atletas ouvidos, e 76% usariam o app nos treinos</h2>
     <div class="bz-body">
-      <article class="cd c-chalk done" style="background:#17171d;color:var(--chalk)">
-        <p class="k" style="padding-bottom:1.2cqw"><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg>Já feito, até 30/11/2026</p>
-        <div class="row"><p class="big" style="color:var(--lime)">106</p><p class="what">exercícios em 22 trilhas, no ar em atleta10.vercel.app</p></div>
-        <div class="row"><p class="big" style="color:var(--lime)">0,71 cm</p><p class="what">de erro médio em 36 saltos sintéticos, sem pessoas reais</p></div>
-        <div class="row"><p class="big" style="color:var(--lime)">75</p><p class="what">testes automáticos rodam a cada mudança no código</p></div>
+      <article class="cd c-vio voice rv" style="--d:0.3s">
+        <div class="head"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-users-three"/></svg>O que 17 atletas disseram</p></div>
+        <div class="vrow"><p class="big cnt">94%</p><div><p class="what">querem acompanhar a evolução</p><span class="meter"><i style="--w:94%;--d:.6s"></i></span></div></div>
+        <div class="vrow"><p class="big cnt">82%</p><div><p class="what">acham a proposta interessante (4 ou 5 de 5)</p><span class="meter"><i style="--w:82%;--d:.75s"></i></span></div></div>
+        <div class="vrow"><p class="big cnt">76%</p><div><p class="what">dariam nota 7+ de 10 para usar</p><span class="meter"><i style="--w:76%;--d:.9s"></i></span></div></div>
+        <div class="vrow"><p class="big cnt">4</p><div><p class="what">pediram para testar primeiro</p></div></div>
+        <p class="src">Pesquisa online, dezembro de 2026: 17 praticantes, 13 de vôlei ou basquete</p>
       </article>
-      <article class="cd c-vio goals">
-        <p class="k"><svg class="i" aria-hidden="true"><use href="#i-calendar-check"/></svg>Próximos 90 dias</p>
-        <div class="g"><p class="big">≤ 3 cm</p><p class="what">de erro em 3 celulares</p></div>
-        <div class="g"><p class="big">1.000</p><p class="what">usuários ativos por mês</p></div>
-        <div class="g"><p class="big">15</p><p class="what">recrutadores ativos</p></div>
-        <div class="g"><p class="big">30</p><p class="what">assinaturas antecipadas</p></div>
-        <span class="pill">Ainda sem usuários reais</span>
-      </article>
+      <div class="side">
+        <article class="cd prod rv" style="--d:0.5s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg>Produto no ar desde 30/11/2026</p>
+          <div class="stats3"><div><p class="big cnt">106</p><p>exercícios em 22 trilhas</p></div><div><p class="big cnt">0,71 cm</p><p>de erro em saltos sintéticos</p></div><div><p class="big cnt">75</p><p>testes automáticos</p></div></div></article>
+        <article class="cd c-lime p1 rv" style="--d:0.65s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-basketball"/></svg>Entrevista P1: basquete, 21 anos</p><p class="big">8 ou 9</p><p class="what">de 10 para usar. Pediu um treino do dia, e o app já tem: a missão do dia.</p></article>
+      </div>
     </div>
   </section>
 
   <section hidden data-brand="off" class="slide bz dark bz-team2" id="time" data-title="Time" aria-labelledby="t-time">
     <h2 class="bz-t" id="t-time"><span class="lbl">Time:</span> quatro pessoas que já entregaram medição, produto, negócio e documentação</h2>
     <div class="bz-body">
-      <article class="cd c-lime"><span class="ini">PM</span><p class="big">Medição</p><h3>Pablo Marchina</h3><p class="what">Cálculo do salto e primeiros testes</p></article>
-      <article class="cd c-vio"><span class="ini">LA</span><p class="big">Produto</p><h3>Lucas Andrade</h3><p class="what">Trilhas, ranking e guia de câmera</p></article>
-      <article class="cd c-cob"><span class="ini">JA</span><p class="big">Negócio</p><h3>Jessica Alves</h3><p class="what">Modelo de receita e metas de validação</p></article>
-      <article class="cd c-chalk"><span class="ini">JP</span><p class="big">Docs</p><h3>João Paulo de Paula</h3><p class="what">Documentação técnica do código</p></article>
+      <article class="cd c-lime rv" style="--d:0.3s"><span class="ini">PM</span><p class="big">Medição</p><h3>Pablo Marchina</h3><p class="what">Cálculo do salto e primeiros testes</p></article>
+      <article class="cd c-vio rv" style="--d:0.42s"><span class="ini">LA</span><p class="big">Produto</p><h3>Lucas Andrade</h3><p class="what">Trilhas, ranking e guia de câmera</p></article>
+      <article class="cd c-cob rv" style="--d:0.54s"><span class="ini">JA</span><p class="big">Negócio</p><h3>Jessica Alves</h3><p class="what">Modelo de receita, pesquisa com atletas e metas</p></article>
+      <article class="cd c-chalk rv" style="--d:0.66s"><span class="ini">JP</span><p class="big">Docs</p><h3>João Paulo de Paula</h3><p class="what">Documentação técnica do código</p></article>
     </div>
   </section>
 
@@ -1172,14 +1243,14 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
     <h2 class="bz-t" id="t-pedido"><span class="lbl">Pedido:</span> parceiros para validar a medição e os primeiros recrutadores</h2>
     <div class="bz-body">
       <div class="asks">
-        <article class="cd c-ink"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg>Validar a medição</p><p class="big push">8 a 12</p><p class="what">atletas com clubes e laboratórios que tenham plataforma de força</p></article>
-        <article class="cd c-vio"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-binoculars"/></svg>Primeiros recrutadores</p><p class="big push">15 a 20</p><p class="what">agências de bolsa, universidades e clubes de base</p></article>
-        <article class="cd c-cob"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-handshake"/></svg>Abrir portas</p><p class="big w push">Conexões</p><p class="what">no esporte, a maior lacuna do nosso plano</p></article>
+        <article class="cd c-ink rv" style="--d:0.3s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg>Validar a medição</p><p class="big push cnt">8 a 12</p><p class="what">atletas com clubes e laboratórios que tenham plataforma de força</p></article>
+        <article class="cd c-vio rv" style="--d:0.42s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-binoculars"/></svg>Primeiros recrutadores</p><p class="big push cnt">15 a 20</p><p class="what">agências de bolsa, universidades e clubes de base</p></article>
+        <article class="cd c-cob rv" style="--d:0.54s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-handshake"/></svg>Abrir portas</p><p class="big w push">Conexões</p><p class="what">no esporte, a maior lacuna do nosso plano</p></article>
       </div>
       <div class="tl">
-        <div><b>Mês 1 a 3</b><p>Medição validada em 3 celulares</p></div>
-        <div><b>Mês 4 a 6</b><p>2% dos ativos assinam o Pro</p></div>
-        <div><b>Mês 7 a 12</b><p>20 recrutadores e LTV&nbsp;÷&nbsp;CAC&nbsp;≥&nbsp;3</p></div>
+        <div style="--d:1.1s"><b>Mês 1 a 3</b><p>Medição validada, 1.000 ativos e 15 recrutadores</p></div>
+        <div style="--d:1.4s"><b>Mês 4 a 6</b><p>2% dos ativos assinam o Pro</p></div>
+        <div style="--d:1.7s"><b>Mês 7 a 12</b><p>20 recrutadores e LTV&nbsp;÷&nbsp;CAC&nbsp;≥&nbsp;3</p></div>
       </div>
     </div>
   </section>
@@ -3599,6 +3670,31 @@ function runViewfinder() {
   }));
 }
 
+
+function countUp(s) {
+  if (reduced.matches) return;
+  s.querySelectorAll(".cnt").forEach((el) => {
+    const fin = el.dataset.fin || (el.dataset.fin = el.textContent);
+    const m = fin.match(/\d{1,3}(?:\.\d{3})+|\d+(?:,\d+)?/);
+    if (!m) return;
+    const raw = m[0], dec = raw.includes(",") ? raw.split(",")[1].length : 0, thou = raw.includes(".");
+    const val = parseFloat(raw.replace(/\./g, "").replace(",", "."));
+    if (!val) return;
+    const fmt = (v) => { let t = dec ? v.toFixed(dec).replace(".", ",") : String(Math.round(v)); if (thou) t = t.replace(/\B(?=(\d{3})+(?!\d))/g, "."); return t; };
+    const host = el.closest('[style*="--d"]');
+    const delay = host ? parseFloat(host.style.getPropertyValue("--d")) || 0 : 0;
+    const t0 = performance.now() + delay * 1000 + 150, dur = 1100;
+    el.textContent = fin.replace(raw, fmt(0));
+    const step = (now) => {
+      if (!s.classList.contains("is-on")) { el.textContent = fin; return; }
+      const p = Math.min(1, Math.max(0, (now - t0) / dur)), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = p >= 1 ? fin : fin.replace(raw, fmt(val * e));
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  });
+}
+
 function goTo(index, updateHash = true) {
   if (index < 0 || index >= slides.length || index === current) return;
   if (slides[current]) onLeave(slides[current].id);
@@ -3608,6 +3704,7 @@ function goTo(index, updateHash = true) {
   slides.forEach((el, i) => { el.hidden = i !== current; el.classList.remove("is-on"); });
   void s.offsetWidth;
   s.classList.add("is-on");
+  countUp(s);
   stage.dataset.tone = s.dataset.tone || "dark";
   stage.dataset.brand = s.dataset.brand || "on";
   stage.dataset.pager = ["abertura", "atleta10"].includes(s.id) ? "off" : "on";
