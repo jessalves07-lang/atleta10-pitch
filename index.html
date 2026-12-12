@@ -783,8 +783,8 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
 /* mercado: três degraus */
 .bz-mkt2 .bz-body { grid-template-columns: repeat(3, 1fr); gap: 1cqw; align-items: end; }
 .bz-mkt2 .cd { height: 100%; }
-.bz-mkt2 .cd:nth-child(2) { height: 82%; }
-.bz-mkt2 .cd:nth-child(3) { height: 64%; }
+.bz-mkt2 .cd:nth-child(2) { height: 96%; }
+.bz-mkt2 .cd:nth-child(3) { height: 92%; }
 .bz-mkt2 .cd .big { font-size: var(--t-hero); }
 
 /* concorrência: mapa 2x2 */
@@ -893,12 +893,12 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
 /* time com fotos: os nomes ficam na mesma linha em todos os cartões (subgrid) */
 .bz-team3 .bz-body { grid-template-columns: repeat(4, 1fr); grid-template-rows: auto auto auto 1fr; column-gap: 1cqw; row-gap: 0; }
 .bz-team3 .cd { grid-row: span 4; display: grid; grid-template-rows: subgrid; padding: 0; gap: 0; }
-.bz-team3 .ph { aspect-ratio: 4 / 3; overflow: hidden; min-height: 0; }
+.bz-team3 .ph { height: 11cqw; overflow: hidden; }
 .bz-team3 .ph img { object-position: 50% 30%; }
 .bz-team3 .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.bz-team3 .nm { margin: 0; padding: 1.5cqw 2cqw 0; font-family: var(--display); font-weight: 900; font-stretch: 55%; text-transform: uppercase; font-size: var(--t-mid); line-height: .9; align-self: start; color: inherit; }
+.bz-team3 .nm { margin: 0; padding: 1.5cqw 2cqw 0; font-family: var(--display); font-weight: 900; font-stretch: 55%; text-transform: uppercase; font-size: 3.3cqw; line-height: .9; align-self: start; color: inherit; }
 .bz-team3 .role { margin: 0; padding: .9cqw 2cqw 0; font-size: var(--t-text); font-weight: 700; line-height: 1.2; }
-.bz-team3 .crs { margin: 0; padding: .3cqw 2cqw 1.8cqw; font-size: var(--t-label); line-height: 1.25; opacity: .8; }
+.bz-team3 .crs { margin: 0; padding: .3cqw 2cqw 0; font-size: var(--t-label); line-height: 1.25; opacity: .8; }
 .bz-team3 .c-lime .role, .bz-team3 .c-chalk .role { color: var(--violet); }
 .bz-team3 .c-vio .role, .bz-team3 .c-cob .role { color: var(--lime); }
 
@@ -921,6 +921,77 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
 .bz-sol2 .cd > .big, .bz-gtm2 .cd > .big, .bz-model2 .top .cd > .big, .bz-ask2 .asks .cd > .big { grid-row: 3; margin: 0 !important; align-self: end; }
 .bz-sol2 .cd > .what, .bz-gtm2 .cd > .what, .bz-model2 .top .cd > .what, .bz-ask2 .asks .cd > .what { grid-row: 4; margin-top: .8cqw; align-self: start; }
 .bz-sol2 .cd > .pill, .bz-gtm2 .cd > .pill, .bz-model2 .top .cd > .pill, .bz-ask2 .asks .cd > .pill { grid-row: 5; margin-top: .9cqw; }
+
+
+/* ===== v5: revisão final ===== */
+.bz .pill.soft { background: rgba(11,11,15,.12); color: inherit; }
+.bz .c-vio .pill.soft, .bz .c-cob .pill.soft, .bz .c-ink .pill.soft { background: rgba(255,255,255,.16); color: inherit; }
+.bz .mini { margin: 0; font-size: var(--t-label); line-height: 1.25; opacity: .85; }
+/* unit economics */
+.bz-ue .bz-body { grid-template-columns: 1.25fr 1fr; gap: 1cqw; grid-template-rows: minmax(0,1fr); }
+.bz-ue .wf { display: grid; grid-template-rows: auto repeat(6, 1fr) auto; gap: .3cqw; }
+.bz-ue .wrow { display: grid; grid-template-columns: 13cqw 1fr 9cqw; align-items: center; gap: 1cqw; }
+.bz-ue .wrow p { margin: 0; font-size: var(--t-label); line-height: 1.2; }
+.bz-ue .wrow .v { text-align: right; font-weight: 700; font-size: var(--t-text); white-space: nowrap; }
+.bz-ue .track { position: relative; height: 2.2cqw; }
+.bz-ue .track i { position: absolute; top: 0; bottom: 0; left: var(--x); width: var(--w); border-radius: .5cqw; background: rgba(255,255,255,.28); }
+.bz-ue .track i.rev { background: var(--violet); } .bz-ue .track i.mar { background: var(--lime); }
+.bz-ue .wrow.tot p { font-weight: 700; }
+.bz-ue .side { display: grid; grid-template-rows: repeat(2, 1fr); gap: 1cqw; min-height: 0; }
+.bz-ue .side .cd { gap: .4cqw; justify-content: center; }
+.bz-ue .side .big { font-size: var(--t-mid); }
+/* concorrência com diretos e indiretos */
+.bz-comp3 .bz-body { grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr 1fr auto; gap: .9cqw; }
+.bz-comp3 .ax { margin: 0; display: flex; align-items: center; gap: .5cqw; font-size: var(--t-label); font-weight: 700; color: var(--mut); }
+.bz-comp3 .ax svg { color: var(--violet); font-size: 1.6em; }
+.bz-comp3 .ax.y { grid-column: 1 / 3; grid-row: 1; } .bz-comp3 .ax.y svg { transform: rotate(-90deg); }
+.bz-comp3 .ax.x { grid-column: 2; grid-row: 4; justify-content: flex-end; align-self: start; }
+.bz-comp3 .diff { grid-column: 1; grid-row: 4; }
+.bz-comp3 .cd { gap: .35cqw; padding: 1.2cqw 1.8cqw; justify-content: center; }
+.bz-comp3 .cd h3 { margin: 0; font-family: var(--display); font-weight: 900; font-stretch: 55%; text-transform: uppercase; font-size: 2.8cqw; line-height: .9; color: inherit; display: flex; align-items: baseline; gap: 1cqw; }
+.bz-comp3 .cd h3 small { font-size: 1.6cqw !important;  font-family: var(--text); font-stretch: 100%; text-transform: none; font-size: var(--t-src); font-weight: 700; padding: .2cqw .8cqw; border-radius: 99px; background: rgba(11,11,15,.08); }
+.bz-comp3 .cd p { margin: 0; font-size: var(--t-label); line-height: 1.25; }
+.bz-comp3 .cd.c-lime { box-shadow: 0 0 0 .3cqw rgba(123,63,242,.25); }
+.bz-comp3 .diff { margin: 0; font-size: var(--t-label); line-height: 1.3; }
+/* plano de validação em 5 etapas */
+.bz-gtm5 .bz-body { grid-template-columns: repeat(5, 1fr); gap: .8cqw; }
+.bz-gtm5 .cd { padding: 1.7cqw 1.8cqw; gap: .6cqw; }
+.bz-gtm5 .cd .n { margin: 0; font-family: var(--display); font-weight: 900; font-stretch: 55%; font-size: var(--t-mid); line-height: .9; }
+.bz-gtm5 .cd h3 { margin: 0; font-size: var(--t-text); font-weight: 700; line-height: 1.15; color: inherit; font-family: var(--text); text-transform: none; }
+.bz-gtm5 .cd p { margin: 0; font-size: var(--t-label); line-height: 1.25; }
+.bz-gtm5 .cd .goal { margin-top: auto; padding-top: .8cqw; border-top: .12cqw solid currentColor; font-weight: 700; }
+/* tração v4 */
+.bz-trac4 .bz-body { grid-template-columns: 1.15fr 1fr; gap: 1cqw; grid-template-rows: minmax(0,1fr); }
+.bz-trac4 .voice { padding: 2cqw 2.4cqw; gap: 0; height: 100%; }
+.bz-trac4 .voice p { margin: 0; }
+.bz-trac4 .vrow { flex: 1 1 auto; display: grid; grid-template-columns: 9.5cqw 1fr; gap: 1.2cqw; align-items: center; border-top: .12cqw solid rgba(255,255,255,.25); }
+.bz-trac4 .vrow .big { font-size: var(--t-mid); color: var(--lime); }
+.bz-trac4 .vrow div { display: grid; gap: .5cqw; align-content: center; }
+.bz-trac4 .meter { height: .5cqw; border-radius: 99px; background: rgba(255,255,255,.22); overflow: hidden; display: block; }
+.bz-trac4 .meter i { display: block; height: 100%; width: var(--w); background: var(--lime); border-radius: inherit; }
+.bz-trac4 .lim { margin-top: .8cqw !important; padding: .9cqw 1.2cqw; border-radius: 1cqw; background: rgba(11,11,15,.28); font-size: var(--t-label); line-height: 1.3; }
+.bz-trac4 .side { display: grid; grid-template-rows: auto 1fr; gap: 1cqw; min-height: 0; }
+.bz-trac4 .prod { background: #17171d; color: var(--chalk); }
+.bz-trac4 .prod .k svg, .bz-trac4 .meas .k svg { color: var(--lime); }
+.bz-trac4 .stats3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1cqw; }
+.bz-trac4 .stats3 .big { font-size: var(--t-mid); color: var(--lime); }
+.bz-trac4 .stats3 p:not(.big) { margin: .2cqw 0 0; font-size: var(--t-label); line-height: 1.2; color: #c9c9c4; }
+.bz-trac4 .meas { background: #17171d; color: var(--chalk); }
+.bz-trac4 .prod, .bz-trac4 .meas { padding: 1.5cqw 2.2cqw; gap: .4cqw; }
+.bz-trac4 .meas .big { font-size: var(--t-mid); color: var(--lime); }
+/* time com fatos */
+.bz-team3 .facts { margin: 0; padding: .4cqw 2cqw 1.4cqw; font-size: var(--t-label); line-height: 1.25; }
+/* pedido final */
+.bz-ask3 .bz-body { grid-template-rows: 1fr auto; gap: 1.6cqw; }
+.bz-ask3 .asks { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: auto 1fr auto auto; column-gap: 1cqw; row-gap: 0; min-height: 0; }
+.bz-ask3 .asks .cd { grid-row: span 4; display: grid; grid-template-rows: subgrid; gap: 0; }
+.bz-ask3 .asks .cd > .k { grid-row: 1; margin-bottom: 1.2cqw; }
+.bz-ask3 .asks .cd > .big { grid-row: 3; font-size: var(--t-hero); align-self: end; }
+.bz-ask3 .asks .cd > .what { grid-row: 4; margin-top: .7cqw; }
+.bz-ask3 .close { display: flex; justify-content: space-between; align-items: end; gap: 2cqw; }
+.bz-ask3 .close .tri { margin: 0; font-family: var(--display); font-weight: 900; font-style: italic; text-transform: uppercase; font-size: 3.6cqw; line-height: 1; }
+.bz-ask3 .close .tri .g { color: #6FAE00; } .bz-ask3 .close .tri .b { color: var(--cobalt); }
+.bz-ask3 .close p { margin: 0; font-size: var(--t-label); }
 
 /* ===== animações do palco (o PDF ignora: lá nenhum slide recebe .is-on) ===== */
 @keyframes bzBar { from { clip-path: inset(100% 0 0 0 round 1.6cqw); } to { clip-path: inset(0 0 0 0 round 1.6cqw); } }
@@ -1204,7 +1275,7 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
     <p class="kick rv" style="align-self:center" style="--d:0.1s"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg>Problema</p>
     <h2 class="d rv-clip" id="t-prob" style="--d:0.2s">Quem treina sozinho fica sem medida e sem vitrine.</h2>
     <div class="body">
-      <article class="card c-ink rv" style="--d:0.4s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-ruler"/></svg>Sem medida</p><p class="num push cnt">0 de 17</p><p class="what">atletas ouvidos medem a própria evolução com números</p><p class="src">Pesquisa Atleta10 no Google Forms, 9 a 12/12/2026: 17 praticantes, amostra de conveniência</p></article>
+      <article class="card c-ink rv" style="--d:0.4s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-ruler"/></svg>Sem medida</p><p class="num push cnt">0 de 17</p><p class="what">atletas ouvidos medem a própria evolução com números</p><p class="src">Pesquisa Atleta10 no Google Forms, 9 a 12/12/2026: n = 17, amostra não probabilística, canal de divulgação não registrado; intenção declarada</p></article>
       <article class="card c-vio rv" style="--d:0.55s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-binoculars"/></svg>Sem vitrine</p><p class="num push cnt">R$&nbsp;10 mil</p><p class="what">pode custar uma agência de bolsa, fora as viagens para peneiras</p><p class="src">Fonte: <a href="https://istoe.com.br/jovens-atletas-do-brasil-aproveitam-habilidades-para-conseguir-bolsa-e-morar-fora/" target="_blank" rel="noopener noreferrer">IstoÉ, 31/03/2019</a></p></article>
       <article class="card c-cob rv" style="--d:0.7s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-device-mobile"/></svg>Por que agora</p><p class="num push cnt">60%</p><p class="what">dos internautas brasileiros só usam o celular, e a câmera já mede o corpo</p><p class="src">Fonte: <a href="https://cetic.br/media/docs/publicacoes/2/20250512115624/tic_domicilios_2024_resumo_executivo.pdf" target="_blank" rel="noopener noreferrer">Cetic.br, TIC Domicílios 2024</a></p></article>
     </div>
@@ -1332,8 +1403,8 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
     <p class="proof rv" style="--d:.8s"><b>8 de 17</b>atletas pagariam o Pro, até R$&nbsp;19,90</p>
     <div class="cols">
       <article class="col free rv" style="--d:.3s"><span class="ic"><svg class="i"><use href="#i-heartbeat"/></svg></span><h3 class="d">Gratuito</h3><p class="one">Trilhas, exercícios, medição e ligas para todos</p><span class="tag">Moedas e ligas em validação</span></article>
-      <article class="col pro rv" style="--d:.42s"><span class="ic"><svg class="i"><use href="#i-crown"/></svg></span><h3 class="d">Pro</h3><p class="price">R$&nbsp;19,90/mês ou R$&nbsp;179/ano</p><p class="one">Perfil visto por recrutadores verificados</p></article>
-      <article class="col club rv" style="--d:.54s"><span class="ic"><svg class="i"><use href="#i-binoculars"/></svg></span><h3 class="d">Recrutadores</h3><p class="price">Grátis no 1º ano, depois R$&nbsp;490/mês</p><p class="one">Clubes, universidades e agências encontram talentos</p></article>
+      <article class="col pro rv" style="--d:.42s"><span class="ic"><svg class="i"><use href="#i-crown"/></svg></span><h3 class="d">Pro</h3><span class="tag">Planejado, ainda não existe</span><p class="price">R$&nbsp;19,90/mês ou R$&nbsp;179/ano</p><p class="one">Portfólio verificável, relatórios e vitrine</p></article>
+      <article class="col club rv" style="--d:.54s"><span class="ic"><svg class="i"><use href="#i-binoculars"/></svg></span><h3 class="d">Recrutadores</h3><span class="tag">Hipótese a testar</span><p class="price">Grátis no 1º ano, depois R$&nbsp;490/mês</p><p class="one">Clubes, universidades e agências encontram talentos</p></article>
     </div>
     <div class="econ rv" style="--d:.75s"><p class="lbl"><svg class="i" aria-hidden="true"><use href="#i-chart-line-up"/></svg>Conta do Pro, estimativa a validar</p><div><p class="n cnt">R$&nbsp;10,41</p><p class="t">de margem por mês</p></div><div><p class="n cnt">R$&nbsp;146</p><p class="t">de LTV em 14 meses</p></div><div><p class="n cnt">R$&nbsp;45</p><p class="t">de CAC máximo</p></div><div><p class="n cnt">2.700</p><p class="t">assinantes para empatar</p></div><p class="src">Fontes: <a href="https://github.com/Lucas-Andrade-Silva/atleta10/blob/main/docs/documentacao.md" target="_blank" rel="noopener noreferrer">plano de negócio do Atleta10</a>; pesquisa Atleta10 no Google Forms, 9 a 12/12/2026, 17 praticantes</p></div>
   </section>
@@ -1346,11 +1417,11 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
       <article class="card c-white rv" style="--d:0.35s"><h3>Agências e peneiras</h3><p>R$&nbsp;8 a 10 mil por bolsa, sem medida padrão</p></article>
       <article class="card c-lime"><h3>Atleta10</h3><p>Grátis para treinar, mede pelo celular Android</p><span class="tag">Ponte com recrutadores: próximo passo</span></article>
       <article class="card c-white rv" style="--d:0.5s"><h3>Redes sociais</h3><p>Grátis, mas vídeo solto não permite comparar atletas</p></article>
-      <article class="card c-white rv" style="--d:0.65s"><h3>HomeCourt</h3><p>Só basquete e iPhone, em inglês, R$&nbsp;23,90 por mês</p></article>
+      <article class="card c-white rv" style="--d:0.65s"><h3>My Jump Lab e HomeCourt</h3><p>Medem pela câmera; My Jump Lab é validado em estudos, HomeCourt é só basquete e iPhone</p></article>
       <p class="ax x2">Mede o desempenho <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></p>
-      <p class="note"><b>TryoutPlayers</b> também mede e conecta, mas só atende equipes.</p>
+      <p class="note">A fórmula do tempo de voo é pública: a aposta é integrar treino, medição sem enviar vídeo e ligas. <b>TryoutPlayers</b> mede e conecta, só para equipes.</p>
     </div>
-    <p class="refs">Fontes: <a href="https://apps.apple.com/BR/app/id1258520424" target="_blank" rel="noopener noreferrer">App Store Brasil, 2022</a>; <a href="https://www.lance.com.br/volei/equipes-universitarias-dos-eua-usarao-tecnologia-brasileira.html" target="_blank" rel="noopener noreferrer">Lance!, 27/02/2019</a>; <a href="https://istoe.com.br/jovens-atletas-do-brasil-aproveitam-habilidades-para-conseguir-bolsa-e-morar-fora/" target="_blank" rel="noopener noreferrer">IstoÉ, 31/03/2019</a></p>
+    <p class="refs">Fontes: <a href="https://apps.apple.com/app/id1554077178" target="_blank" rel="noopener noreferrer">My Jump Lab, App Store</a>; <a href="https://apps.apple.com/BR/app/id1258520424" target="_blank" rel="noopener noreferrer">HomeCourt, App Store Brasil, 2022</a>; <a href="https://www.lance.com.br/volei/equipes-universitarias-dos-eua-usarao-tecnologia-brasileira.html" target="_blank" rel="noopener noreferrer">Lance!, 27/02/2019</a>; <a href="https://istoe.com.br/jovens-atletas-do-brasil-aproveitam-habilidades-para-conseguir-bolsa-e-morar-fora/" target="_blank" rel="noopener noreferrer">IstoÉ, 31/03/2019</a></p>
   </section>
 
   <section class="slide x dk x-trac" id="tracao" data-title="Tração e validação" hidden aria-labelledby="t-trac">
@@ -1362,13 +1433,13 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
         <div class="vrow"><p class="num cnt">94%</p><div><p class="what">querem acompanhar a própria evolução</p><span class="meter"><i style="--w:94%;--d:.7s"></i></span></div></div>
         <div class="vrow"><p class="num cnt">82%</p><div><p class="what">acham a proposta interessante (nota 4 ou 5 de 5)</p><span class="meter"><i style="--w:82%;--d:.85s"></i></span></div></div>
         <div class="vrow"><p class="num cnt">76%</p><div><p class="what">dariam nota 7 ou mais, de 10, para usar</p><span class="meter"><i style="--w:76%;--d:1s"></i></span></div></div>
-        <div class="vrow"><p class="num cnt">8</p><div><p class="what">pagariam o Pro, e 4 já deixaram o e-mail para testar</p></div></div>
-        <p class="src">Pesquisa Atleta10 no Google Forms, 9 a 12/12/2026: 17 praticantes, amostra de conveniência</p>
+        <div class="vrow"><p class="num cnt">8</p><div><p class="what">declararam que pagariam o Pro (intenção, não compra); 4 deixaram e-mail</p></div></div>
+        <p class="src">Pesquisa Atleta10 no Google Forms, 9 a 12/12/2026: n = 17, amostra não probabilística, canal de divulgação não registrado; intenção declarada</p>
       </article>
       <div class="side">
-        <article class="card c-panel rv" style="--d:0.5s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-seal-check"/></svg>Produto no ar desde 30/11/2026</p>
-          <div class="stats"><div><p class="num cnt">106</p><p>exercícios em 22 trilhas</p></div><div><p class="num cnt">0,71 cm</p><p>de erro em saltos sintéticos</p></div><div><p class="num cnt">83</p><p>testes de unidade passando</p></div></div>
-          <p class="src">Fonte: <a href="https://github.com/Lucas-Andrade-Silva/atleta10" target="_blank" rel="noopener noreferrer">repositório do Atleta10, branch main, 12/12/2026</a></p></article>
+        <article class="card c-panel rv" style="--d:0.5s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-seal-check"/></svg>No ar em atleta10.vercel.app</p>
+          <div class="stats"><div><p class="num cnt">106</p><p>exercícios em 22 trilhas</p></div><div><p class="num cnt">0,71 cm</p><p>de erro em saltos sintéticos, sem vídeo real</p></div><div><p class="num cnt">104</p><p>testes de unidade passando</p></div></div>
+          <p class="src">Fonte: <a href="https://github.com/Lucas-Andrade-Silva/atleta10" target="_blank" rel="noopener noreferrer">commit a1b1796 da branch main, 12/12/2026</a></p></article>
         <article class="card c-lime p1 rv" style="--d:0.65s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-basketball"/></svg>Entrevista P1: basquete, 21 anos</p><p class="num push">8 ou 9</p><p class="what">de 10 para usar. Pediu um treino do dia, e o app já tem: a missão do dia.</p><p class="src">Fonte: registro de entrevistas da equipe, dezembro de 2026</p></article>
       </div>
     </div>
@@ -1391,7 +1462,7 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
     <div class="body">
       <div class="asks">
         <article class="card c-panel rv" style="--d:0.35s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg>Validar a medição</p><p class="num cnt">8 a 12</p><p class="what">atletas, com clubes e laboratórios que tenham plataforma de força</p></article>
-        <article class="card c-vio rv" style="--d:0.47s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-binoculars"/></svg>Primeiros recrutadores</p><p class="num cnt">15 a 20</p><p class="what">agências de bolsa, universidades e clubes de base, grátis no 1º ano</p></article>
+        <article class="card c-vio rv" style="--d:0.47s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-binoculars"/></svg>Testar recrutadores</p><p class="num cnt">15 a 20</p><p class="what">entrevistas com agências, universidades e clubes: o app baixa o custo de achar atletas?</p></article>
         <article class="card c-cob rv" style="--d:0.59s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-lightning"/></svg>Para chegar lá</p><p class="num">Conexões</p><p class="what">no esporte, a maior lacuna apontada no nosso plano</p></article>
       </div>
       <div class="tl">
