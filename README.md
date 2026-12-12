@@ -1,8 +1,8 @@
-# Atleta10 | Pitch final
+# Atleta10 | Pitch Hack Brasil 2026
 
-Apresentação do pitch do Atleta10 em uma página HTML.
+Equipe FilasOff: João Paulo de Paula, Jessica Alves, Lucas Andrade e Pablo Marchina.
 
-- Apresentação: `index.html`
-- Controle pelo celular: `controle.html` (aberto pelo QR Code do primeiro slide)
-
-Setas ou espaço passam os slides, F abre a tela cheia.
+- Apresentação do palco: `index.html` (setas ou espaço passam os slides, F abre a tela cheia, C abre o controle pelo celular)
+- Controle pelo celular: `controle.html`, aberto pelo QR Code do painel (tecla C)
+- Pitch deck para avaliação: `Atleta10_Pitch_HackBrasil2026.pdf`, 12 slides
+- App: https://atleta10.vercel.app
