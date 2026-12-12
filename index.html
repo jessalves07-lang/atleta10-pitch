@@ -703,6 +703,18 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
 .bz-cover .r { position: relative; background: var(--cobalt); overflow: hidden; }
 .bz-cover .r img { position: absolute; left: 50%; bottom: 0; height: 92%; width: auto; transform: translateX(-50%); }
 
+
+/* capa v2: só marca, promessa e uma linha de contexto */
+.bz-cover2 { display: grid; grid-template-columns: 1.15fr 1fr; padding: 0; gap: 0; }
+.bz-cover2 .l { display: flex; flex-direction: column; justify-content: center; gap: 2.2cqw; padding: 5cqw 4cqw 4cqw 5cqw; }
+.bz-cover2 .wm { width: 22cqw; height: auto; }
+.bz-cover2 .tag { border: 0; outline: 0; padding: 0; background: none; box-shadow: none; margin: 1.4cqw 0 0; font-family: var(--display); font-weight: 900; font-stretch: 55%; text-transform: uppercase; font-size: 7.2cqw; line-height: .86; letter-spacing: -.005em; color: var(--chalk); max-width: 46cqw; }
+.bz-cover2 .sub { margin: 0; font-size: 2.4cqw !important; line-height: 1.25; color: #c9c9c4; max-width: 44cqw; }
+.bz-cover2 .meta2 { margin: auto 0 0; font-size: var(--t-src) !important; color: #a9a9a3; }
+.bz-cover2 .meta2 b { color: var(--lime); font-weight: 600; }
+.bz-cover2 .r { position: relative; background: var(--cobalt); overflow: hidden; }
+.bz-cover2 .r img { position: absolute; left: 50%; bottom: 0; height: 92%; width: auto; transform: translateX(-50%); }
+
 /* problema */
 .bz-prob .bz-body { grid-template-columns: 1.45fr 1fr; align-items: stretch; }
 .bz-list { display: grid; gap: 1.5cqw; align-content: start; margin: 0; padding: 0; list-style: none; }
@@ -776,14 +788,14 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
 .bz-mkt2 .cd .big { font-size: var(--t-hero); }
 
 /* concorrência: mapa 2x2 */
-.bz-comp2 .bz-body { grid-template-columns: 3cqw 1fr 1fr; grid-template-rows: 1fr 1fr auto; gap: 1cqw; }
-.bz-comp2 .foot { grid-column: 3; grid-row: 3; font-size: var(--t-label) !important; line-height: 1.3; }
+.bz-comp2 .bz-body { grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr 1fr auto; gap: 1cqw; }
+.bz-comp2 .foot { margin: 0; grid-column: 2; grid-row: 4; font-size: var(--t-label) !important; line-height: 1.3; }
 .bz-comp2 .foot .src { font-size: 1.9cqw; }
 .bz-comp2 .ax { font-size: var(--t-label); font-weight: 700; color: var(--mut); display: flex; align-items: center; gap: .6cqw; }
 .bz-comp2 .ax svg { font-size: 2.2cqw; color: var(--violet); }
-.bz-comp2 .ax.y svg { transform: rotate(90deg); }
-.bz-comp2 .ax.y { grid-column: 1; grid-row: 1 / 3; writing-mode: vertical-rl; transform: rotate(180deg); justify-content: center; }
-.bz-comp2 .ax.x { grid-column: 2; grid-row: 3; justify-content: flex-start; align-items: flex-start; }
+.bz-comp2 .ax.y svg { transform: rotate(-90deg); }
+.bz-comp2 .ax.y { grid-column: 1 / 3; grid-row: 1; margin: 0; }
+.bz-comp2 .ax.x { grid-column: 1; grid-row: 4; justify-content: flex-start; align-items: flex-start; margin: 0; }
 .bz-comp2 .cd { justify-content: center; gap: .6cqw; }
 .bz-comp2 .cd h3 { font-family: var(--display); font-weight: 900; font-stretch: 55%; text-transform: uppercase; font-size: var(--t-mid); line-height: .9; margin: 0; color: inherit; }
 .bz-comp2 .cd p { font-size: var(--t-text); line-height: 1.22; }
@@ -834,7 +846,7 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
 .bz-prob2 figcaption { font-size: var(--t-src) !important; color: var(--mut); line-height: 1.25; }
 .bz-prob2 .grid4 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 1cqw; min-height: 0; }
 .bz-prob2 .cd { padding: 1.8cqw 2.2cqw; gap: .5cqw; justify-content: flex-end; }
-.bz-prob2 .cd .big { font-size: var(--t-big); margin-top: auto; }
+.bz-prob2 .cd .big { font-size: var(--t-mid); margin-top: auto; }
 
 .bz-sol2 .bz-body { grid-template-columns: repeat(4, 1fr); gap: 1cqw; }
 .bz-sol2 .cd { padding: 2.2cqw; gap: .9cqw; }
@@ -889,6 +901,17 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
 .bz-team3 .crs { margin: 0; padding: .3cqw 2cqw 1.8cqw; font-size: var(--t-label); line-height: 1.25; opacity: .8; }
 .bz-team3 .c-lime .role, .bz-team3 .c-chalk .role { color: var(--violet); }
 .bz-team3 .c-vio .role, .bz-team3 .c-cob .role { color: var(--lime); }
+
+
+/* fontes completas no rodapé de cada slide; o número no cartão aponta para a fonte */
+.bz .refs { margin-top: auto; font-size: var(--t-src); line-height: 1.3; color: var(--mut); display: block; }
+.bz .refs span { margin-right: 1cqw; }
+.bz .refs b { font-weight: 700; margin-right: .3cqw; }
+.bz .refs sup, .bz sup.m { font-size: .72em; font-weight: 700; vertical-align: super; line-height: 0; margin-right: .15em; }
+.bz sup.m { margin-left: .2em; color: inherit; opacity: .8; }
+.bz .refs a { color: inherit; text-decoration: underline; text-decoration-thickness: .08em; text-underline-offset: .15em; }
+.bz.dark .refs { --mut: #a9a9a3; }
+.bz-cover .r, .bz-end .r { position: relative; }
 
 /* ===== animações do palco (o PDF ignora: lá nenhum slide recebe .is-on) ===== */
 @keyframes bzBar { from { clip-path: inset(100% 0 0 0 round 1.6cqw); } to { clip-path: inset(0 0 0 0 round 1.6cqw); } }
@@ -1195,10 +1218,11 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
   <section hidden data-brand="off" class="slide bz light bz-mkt2" id="mercado" data-title="Mercado" data-tone="light" aria-labelledby="t-mercado">
     <h2 class="bz-t" id="t-mercado"><span class="lbl">Mercado:</span> de 4,6 milhões de atletas a até 8.800 assinantes em 3 anos</h2>
     <div class="bz-body">
-      <article class="cd c-cob" style="--d:0.25s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-users-three"/></svg>Mercado total</p><p class="big push cnt">4,6 mi</p><p class="what">praticantes e ex-praticantes de vôlei, basquete e handebol</p><p class="src">Fonte: IBGE, PNAD 2015</p></article>
-      <article class="cd c-vio" style="--d:0.5s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg>Querem carreira ou bolsa</p><p class="big push cnt">220 mil</p><p class="what">até 20% dos 1,1 mi que ainda jogam</p><p class="src">Hipótese do plano: 10% a 20%, ou 110 a 220 mil</p></article>
-      <article class="cd c-lime" style="--d:0.75s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-trophy"/></svg>Nossa meta em 3 anos</p><p class="big push cnt">8.800</p><p class="what">assinantes, até R$&nbsp;2 mi por ano</p><p class="src">Hipótese do plano: 2% a 4%, ou 2.200 a 8.800</p></article>
+      <article class="cd c-cob" style="--d:0.25s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-users-three"/></svg>Mercado total</p><p class="big push cnt">4,6 mi</p><p class="what">praticantes e ex-praticantes de vôlei, basquete e handebol<sup class="m">1</sup></p></article>
+      <article class="cd c-vio" style="--d:0.5s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg>Querem carreira ou bolsa</p><p class="big push cnt">220 mil</p><p class="what">até 20% dos 1,1 mi que ainda jogam</p><p class="src">Hipótese do plano: 10% a 20%, ou 110 a 220 mil<sup class="m">2</sup></p></article>
+      <article class="cd c-lime" style="--d:0.75s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-trophy"/></svg>Nossa meta em 3 anos</p><p class="big push cnt">8.800</p><p class="what">assinantes, até R$&nbsp;2 mi por ano</p><p class="src">Hipótese do plano: 2% a 4%, ou 2.200 a 8.800<sup class="m">2</sup></p></article>
     </div>
+    <footer class="refs"><b>Fontes:</b> <span><sup>1</sup>IBGE, PNAD 2015: Práticas de esporte, 2017 (<a href="https://biblioteca.ibge.gov.br/visualizacao/livros/liv100364.pdf">biblioteca.ibge.gov.br</a>)</span> <span><sup>2</sup>plano de negócio, documentação do projeto (<a href="https://github.com/Lucas-Andrade-Silva/atleta10/blob/main/docs/documentacao.md">github.com/Lucas-Andrade-Silva/atleta10</a>)</span></footer>
   </section>
 
   <section class="slide s-model" id="modelo" data-title="Modelo freemium" hidden aria-labelledby="t-modelo">
@@ -1214,33 +1238,34 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
   <section hidden data-brand="off" class="slide bz light bz-comp2" id="concorrencia" data-title="Concorrência" data-tone="light" aria-labelledby="t-comp">
     <h2 class="bz-t" id="t-comp"><span class="lbl">Concorrência:</span> quem mede não leva até recrutadores, e quem leva cobra caro</h2>
     <div class="bz-body">
-      <p class="ax y">Leva até recrutadores <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></p>
-      <article class="cd c-white rv" style="--d:0.3s"><h3>Agências e peneiras</h3><p>R$&nbsp;8 a 10 mil por bolsa, sem medida padrão</p></article>
+      <p class="ax y"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg>Leva até recrutadores</p>
+      <article class="cd c-white rv" style="--d:0.3s"><h3>Agências e peneiras</h3><p>R$&nbsp;8 a 10 mil por bolsa, sem medida padrão<sup class="m">3</sup></p></article>
       <article class="cd c-lime us" style="--d:1.05s"><h3>Atleta10</h3><p>Grátis e mede pelo celular Android</p><span class="pill">Recrutadores: próximo passo</span></article>
       <article class="cd c-white rv" style="--d:0.45s"><h3>Redes sociais</h3><p>Grátis, mas vídeo solto não permite comparar atletas</p></article>
-      <article class="cd c-white rv" style="--d:0.6s"><h3>HomeCourt</h3><p>Só basquete e iPhone, em inglês, R$&nbsp;23,90/mês</p></article>
+      <article class="cd c-white rv" style="--d:0.6s"><h3>HomeCourt</h3><p>Só basquete e iPhone, em inglês, R$&nbsp;23,90/mês<sup class="m">1</sup></p></article>
       <p class="ax x">Mede o desempenho <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></p>
-      <p class="foot rv" style="--d:0.8s"><b>TryoutPlayers</b> também mede e conecta, mas só atende equipes.<br><span class="src">Fontes: App Store Brasil, 2022; Lance!, 2019; IstoÉ, 2019</span></p>
+      <p class="foot rv" style="--d:0.8s"><b>TryoutPlayers</b> também mede e conecta, mas só atende equipes<sup class="m">2</sup>.</p>
     </div>
+    <footer class="refs"><b>Fontes:</b> <span><sup>1</sup>App Store Brasil, 2022 (<a href="https://apps.apple.com/BR/app/id1258520424">apps.apple.com</a>)</span> <span><sup>2</sup>Lance!, 27/02/2019 (<a href="https://www.lance.com.br/volei/equipes-universitarias-dos-eua-usarao-tecnologia-brasileira.html">lance.com.br</a>)</span> <span><sup>3</sup>IstoÉ, 31/03/2019 (<a href="https://istoe.com.br/jovens-atletas-do-brasil-aproveitam-habilidades-para-conseguir-bolsa-e-morar-fora/">istoe.com.br</a>)</span></footer>
   </section>
 
   <section hidden data-brand="off" class="slide bz dark bz-trac3" id="tracao" data-title="Tração e validação" aria-labelledby="t-tracao">
-    <h2 class="bz-t" id="t-tracao"><span class="lbl">Tração e validação:</span> 17 atletas ouvidos: 76% usariam o app e 8 pagariam o Pro</h2>
+    <h2 class="bz-t" id="t-tracao"><span class="lbl">Tração e validação:</span> 76% de 17 atletas usariam o app, e 8 pagariam</h2>
     <div class="bz-body">
       <article class="cd c-vio voice rv" style="--d:0.3s">
-        <div class="head"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-users-three"/></svg>O que 17 atletas disseram</p></div>
+        <div class="head"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-users-three"/></svg>O que 17 atletas disseram<sup class="m">1</sup></p></div>
         <div class="vrow"><p class="big cnt">94%</p><div><p class="what">querem acompanhar a evolução</p><span class="meter"><i style="--w:94%;--d:.6s"></i></span></div></div>
         <div class="vrow"><p class="big cnt">82%</p><div><p class="what">acham a proposta interessante (4 ou 5 de 5)</p><span class="meter"><i style="--w:82%;--d:.75s"></i></span></div></div>
         <div class="vrow"><p class="big cnt">76%</p><div><p class="what">dariam nota 7+ de 10 para usar</p><span class="meter"><i style="--w:76%;--d:.9s"></i></span></div></div>
         <div class="vrow"><p class="big cnt">8</p><div><p class="what">pagariam o Pro; 4 já deixaram o e-mail para testar</p></div></div>
-        <p class="src">Fonte: pesquisa Atleta10, dez. 2026, com 17 praticantes, 13 de vôlei ou basquete</p>
-      </article>
+              </article>
       <div class="side">
         <article class="cd prod rv" style="--d:0.5s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg>Produto no ar desde 30/11/2026</p>
-          <div class="stats3"><div><p class="big cnt">106</p><p>exercícios em 22 trilhas</p></div><div><p class="big cnt">0,71 cm</p><p>de erro em saltos sintéticos</p></div><div><p class="big cnt">75</p><p>testes automáticos</p></div></div><p class="src">Fonte: repositório do projeto</p></article>
-        <article class="cd c-lime p1 rv" style="--d:0.65s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-basketball"/></svg>Entrevista P1: basquete, 21 anos</p><p class="big">8 ou 9</p><p class="what">de 10 para usar. Pediu um treino do dia, e o app já tem: a missão do dia.</p><p class="src">Fonte: entrevista P1, dez. 2026</p></article>
+          <div class="stats3"><div><p class="big cnt">106</p><p>exercícios</p></div><div><p class="big cnt">0,71 cm</p><p>erro, saltos sintéticos</p></div><div><p class="big cnt">83</p><p>testes passando<sup class="m">2</sup></p></div></div></article>
+        <article class="cd c-lime p1 rv" style="--d:0.65s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-basketball"/></svg>Entrevista P1: basquete, 21 anos</p><p class="big">8 ou 9</p><p class="what">de 10 para usar; pediu o treino do dia, que o app já tem<sup class="m">3</sup></p></article>
       </div>
     </div>
+    <footer class="refs"><b>Fontes:</b> <span><sup>1</sup>Pesquisa Atleta10 (Google Forms, 9 a 12/12/2026): 17 praticantes, amostra de conveniência</span> <span><sup>2</sup>repositório, branch main, 12/12/2026 (<a href="https://github.com/Lucas-Andrade-Silva/atleta10">github.com/Lucas-Andrade-Silva/atleta10</a>)</span> <span><sup>3</sup>entrevista P1, dez. 2026</span></footer>
   </section>
 
   <section hidden data-brand="off" class="slide bz dark bz-team3" id="time" data-title="Time" aria-labelledby="t-time">
@@ -1257,16 +1282,17 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
     <h2 class="bz-t" id="t-pedido"><span class="lbl">Pedido:</span> parceiros para validar a medição e os primeiros recrutadores</h2>
     <div class="bz-body">
       <div class="asks">
-        <article class="cd c-ink rv" style="--d:0.3s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg>Validar a medição</p><p class="big push cnt">8 a 12</p><p class="what">atletas com clubes e laboratórios que tenham plataforma de força</p></article>
-        <article class="cd c-vio rv" style="--d:0.42s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-binoculars"/></svg>Primeiros recrutadores</p><p class="big push cnt">15 a 20</p><p class="what">agências de bolsa, universidades e clubes de base</p></article>
+        <article class="cd c-ink rv" style="--d:0.3s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-flask"/></svg>Validar a medição</p><p class="big push cnt">8 a 12</p><p class="what">atletas, com clubes e laboratórios parceiros</p></article>
+        <article class="cd c-vio rv" style="--d:0.42s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-binoculars"/></svg>Primeiros recrutadores</p><p class="big push cnt">15 a 20</p><p class="what">agências, universidades e clubes</p></article>
         <article class="cd c-cob rv" style="--d:0.54s"><p class="k"><svg class="i" aria-hidden="true"><use href="#i-handshake"/></svg>Abrir portas</p><p class="big w push">Conexões</p><p class="what">no esporte, a maior lacuna do nosso plano</p></article>
       </div>
-      <div class="tl">
+      <div class="tl" aria-label="Metas do plano">
         <div style="--d:1.1s"><b>Mês 1 a 3</b><p>Medição validada, 1.000 ativos e 15 recrutadores</p></div>
         <div style="--d:1.4s"><b>Mês 4 a 6</b><p>2% dos ativos assinam o Pro</p></div>
         <div style="--d:1.7s"><b>Mês 7 a 12</b><p>20 recrutadores e LTV&nbsp;÷&nbsp;CAC&nbsp;≥&nbsp;3</p></div>
       </div>
     </div>
+    <footer class="refs"><b>Fonte:</b> <span><sup>1</sup>plano de negócio, documentação do projeto (<a href="https://github.com/Lucas-Andrade-Silva/atleta10/blob/main/docs/documentacao.md">github.com/Lucas-Andrade-Silva/atleta10</a>)</span></footer>
   </section>
 
   <section class="slide s-look" id="olhar" data-title="Nós queremos olhar" data-section="Encerramento" hidden aria-labelledby="t-olhar" style="--fx:24%;--fy:64%">
