@@ -913,6 +913,15 @@ body.remote-mode .stage, body.remote-mode .nav { display: none !important; }
 .bz.dark .refs { --mut: #a9a9a3; }
 .bz-cover .r, .bz-end .r { position: relative; }
 
+
+/* números grandes na mesma linha em cartões lado a lado (subgrid) */
+.bz-sol2 .bz-body, .bz-gtm2 .bz-body, .bz-model2 .top, .bz-ask2 .asks { grid-template-rows: auto 1fr auto auto auto; row-gap: 0; }
+.bz-sol2 .cd, .bz-gtm2 .cd, .bz-model2 .top .cd, .bz-ask2 .asks .cd { grid-row: span 5; display: grid; grid-template-rows: subgrid; gap: 0; }
+.bz-sol2 .cd > .k, .bz-gtm2 .cd > .k, .bz-model2 .top .cd > .k, .bz-ask2 .asks .cd > .k { grid-row: 1; align-self: start; margin-bottom: 1.4cqw; }
+.bz-sol2 .cd > .big, .bz-gtm2 .cd > .big, .bz-model2 .top .cd > .big, .bz-ask2 .asks .cd > .big { grid-row: 3; margin: 0 !important; align-self: end; }
+.bz-sol2 .cd > .what, .bz-gtm2 .cd > .what, .bz-model2 .top .cd > .what, .bz-ask2 .asks .cd > .what { grid-row: 4; margin-top: .8cqw; align-self: start; }
+.bz-sol2 .cd > .pill, .bz-gtm2 .cd > .pill, .bz-model2 .top .cd > .pill, .bz-ask2 .asks .cd > .pill { grid-row: 5; margin-top: .9cqw; }
+
 /* ===== animações do palco (o PDF ignora: lá nenhum slide recebe .is-on) ===== */
 @keyframes bzBar { from { clip-path: inset(100% 0 0 0 round 1.6cqw); } to { clip-path: inset(0 0 0 0 round 1.6cqw); } }
 @keyframes bzPop { 0% { opacity: 0; scale: .82; } 70% { opacity: 1; scale: 1.04; } 100% { opacity: 1; scale: 1; } }
